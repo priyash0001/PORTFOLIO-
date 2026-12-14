@@ -1,6 +1,8 @@
-# Priyash Pagare – Mascot Portfolio
+# Priyash Pagare – Portfolio
 
-An interactive, animated portfolio hero built with **Next.js (App Router)**, **TypeScript**, **Tailwind CSS**, and **shadcn/ui**.
+An interactive, animated portfolio built with **Next.js 16 (App Router)**, **TypeScript**, **Tailwind CSS v4**, and **shadcn/ui**.
+
+Showcases Priyash Pagare's profile as an Information Technology student — featuring an interactive mascot hero, skills, projects, education, and more.
 
 ---
 
@@ -11,13 +13,14 @@ mascot-portfolio/
 ├── app/
 │   ├── favicon.ico
 │   ├── globals.css              # Custom font imports & reset
-│   ├── layout.tsx               # Root app layout
-│   └── page.tsx                 # Main portfolio page utilizing MascotPortfolioHero
+│   ├── layout.tsx               # Root app layout (metadata)
+│   └── page.tsx                 # Main page: hero + portfolio sections
 ├── components/
 │   └── ui/
 │       ├── button.tsx           # shadcn button component
 │       ├── demo.tsx             # Demo wrapper
-│       └── mascot-portfolio-hero.tsx # The interactive mascot hero component
+│       ├── mascot-portfolio-hero.tsx  # Interactive mascot hero component
+│       └── portfolio-sections.tsx     # About, Skills, Projects, Education, etc.
 ├── lib/
 │   └── utils.ts                 # Utility functions (cn helper)
 ├── public/                      # Static assets & images
@@ -32,10 +35,9 @@ mascot-portfolio/
 ## 🚀 How to Run the Project
 
 ### Option 1: Double-Click Launcher (Windows)
-Double-click [**`start-dev.bat`**](file:///C:/Users/pagar/.gemini/antigravity/scratch/mascot-portfolio/start-dev.bat) in the project folder. It will launch the development server and open `http://localhost:3000` in your default browser automatically.
+Double-click **`start-dev.bat`** in the project folder. It will launch the development server and open `http://localhost:3000` in your default browser.
 
 ### Option 2: Terminal / PowerShell
-Open your terminal and run:
 ```powershell
 cd C:\Users\pagar\.gemini\antigravity\scratch\mascot-portfolio
 npm run dev
@@ -44,17 +46,41 @@ Then visit [http://localhost:3000](http://localhost:3000).
 
 ---
 
-## 🎨 Customizing the Component
+## 🎨 Sections
 
-You can edit props directly inside [`app/page.tsx`](file:///C:/Users/pagar/.gemini/antigravity/scratch/mascot-portfolio/app/page.tsx):
+| Section | Description |
+|---|---|
+| **Hero** | Animated mascot poster with name, disciplines, and clickable speech bubbles |
+| **About Me** | Bio, location, quick facts card |
+| **Skills & Learning** | Programming languages (C, C++, Python), DSA topics, development skills |
+| **Projects** | AI-Powered Hint Assistant, PRISM, TradeX, RailPulse |
+| **Education** | KBT College of Engineering, Nashik |
+| **Interests** | AI, Software Dev, DSA, Web Dev, UI/UX, and more |
+| **Career Objective** | Software development & AI career goals |
+| **Connect** | GitHub links and contact placeholder |
+
+---
+
+## 🎨 Customizing the Hero
+
+Edit props in [`app/page.tsx`](app/page.tsx):
 
 | Prop | Description | Example |
 |---|---|---|
 | `year` | First headline word/year | `"2026"` |
 | `initials` | Initials or short tag | `"PP"` |
-| `discipline` | Sub-label in the index pill | `"UI/UX · AI/ML"` |
-| `services` | List of items along the bottom | `["UI/UX Design", "AI / ML", "Data Science"]` |
-| `greetings` | Phrases spoken on clicking the mascot | `["Hi! I'm Priyash 👋", ...]` |
+| `discipline` | Sub-label in the index pill | `"IT · Software Dev"` |
+| `services` | Items along the bottom | `["Software Development", "AI / ML", ...]` |
+| `greetings` | Phrases on clicking the mascot | `["Hi! I'm Priyash 👋", ...]` |
 | `accent` | Accent color hex code | `"#5fb57a"` |
 | `paper` | Background paper tone | `"#ebebea"` |
 | `ink` | Text & stroke color | `"#111111"` |
+
+---
+
+## 👤 About Priyash Pagare
+
+- **Field:** Information Technology
+- **Location:** Nashik, Maharashtra, India
+- **GitHub:** [github.com/priyash0001](https://github.com/priyash0001)
+- **Interests:** Software Development, AI, DSA, Web Development, Problem Solving
